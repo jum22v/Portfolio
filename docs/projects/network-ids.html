@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Network IDS Lab | Juan Morales</title>
+<meta name="description" content="Tuned a detector to catch a 21-port scan while clearing a false positive caused by ordinary traffic.">
+<meta name="theme-color" content="#0c1831">
+<link rel="canonical" href="https://jum22v.github.io/Portfolio/projects/network-ids.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Juan Morales">
+<meta property="og:title" content="Network IDS Lab | Juan Morales">
+<meta property="og:description" content="Tuned a detector to catch a 21-port scan while clearing a false positive caused by ordinary traffic.">
+<meta property="og:url" content="https://jum22v.github.io/Portfolio/projects/network-ids.html">
+<meta property="og:image" content="https://jum22v.github.io/Portfolio/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Juan Morales, Cybersecurity Analyst candidate. Network detection, Windows identity and access.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Network IDS Lab | Juan Morales">
+<meta name="twitter:description" content="Tuned a detector to catch a 21-port scan while clearing a false positive caused by ordinary traffic.">
+<meta name="twitter:image" content="https://jum22v.github.io/Portfolio/og-image.png">
+<link rel="icon" href="../favicon.png?v=jm2" type="image/png" sizes="64x64">
+<link rel="preload" href="../fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="detail-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="identity" href="../index.html"><span class="mark" aria-hidden="true">JM</span><span>Juan Morales</span></a>
+    <nav aria-label="Main"><a href="../index.html#work">Work</a><a href="../index.html#experience">Experience</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a><a class="nav-resume" href="../Juan_Morales_Resume.pdf">Resume</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="case-hero"><div class="wrap">
+  <a class="back" href="../index.html#work">All projects</a>
+  <p class="eyebrow">Detection engineering <span aria-hidden="true">/</span> <time datetime="2026-09">Sep 2026</time></p>
+  <h1>Network IDS Lab</h1>
+  <p class="intro">What separates an ordinary burst of traffic from a port scan?</p>
+  <ul class="stack" aria-label="Tools"><li>Suricata</li><li>Python</li><li>Wireshark</li><li>Streamlit</li></ul>
+  <a class="project-resource" href="https://github.com/jum22v/Network-IDS-Lab">View source on GitHub</a>
+</div></section>
+<div class="wrap case-grid">
+  <article aria-label="Case study">
+    <section><h2>The setup</h2><p>I built an isolated Linux network with a client and server, captured traffic with tcpdump and inspected the captures in Wireshark. Three custom Suricata rules covered ICMP traffic, sensitive-file requests and repeated TCP connections.</p></section><section><h2>What changed</h2><p>A connection-count rule flagged 11 legitimate connections to a single service. I added a Python detector that counts distinct destination ports in a rolling 60-second window. In the controlled tests, that change cleared the benign false positive and retained detection of a 21-port scan.</p></section><section><h2>Reviewing the evidence</h2><p>I built a Streamlit dashboard to inspect IP addresses, ports, protocols and alerts, with configurable thresholds and CSV exports. The results come from three controlled scenarios. A wider traffic sample would be needed to measure performance outside the lab.</p></section>
+  </article>
+  <aside class="evidence" aria-labelledby="evidence-heading">
+    <h2 id="evidence-heading">Lab results</h2>
+    <strong>21 destination ports</strong>
+    <p>in the controlled scan</p>
+    <table><caption class="sr-only">Observed results for Network IDS Lab</caption>
+      <thead><tr><th scope="col">Case</th><th scope="col">Traffic observed</th><th scope="col">Detector outcome</th></tr></thead>
+      <tbody><tr><th scope="row">Legitimate traffic</th><td>11 connections to 1 port</td><td>No scan flag after tuning</td></tr><tr><th scope="row">Controlled scan</th><td>21 distinct destination ports</td><td>Scan still flagged</td></tr></tbody>
+    </table>
+  </aside>
+</div>
+
+<nav class="wrap case-next" aria-label="Next project"><span>Next project</span><a href="active-directory.html">Active Directory &amp; Access Management Lab</a></nav>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner"><span>Juan Morales · Miami, Florida</span><span class="footer-links"><a href="https://github.com/jum22v">GitHub</a><a href="https://www.linkedin.com/in/jmorales03/">LinkedIn</a><a href="../Juan_Morales_Resume.pdf">Resume</a></span></div></footer>
+
+</body>
+</html>

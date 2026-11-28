@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Active Directory &amp; Access Management Lab | Juan Morales</title>
+<meta name="description" content="Verified department-level file access, offboarded a test user and diagnosed Group Policy scope on a Windows workstation.">
+<meta name="theme-color" content="#0c1831">
+<link rel="canonical" href="https://jum22v.github.io/Portfolio/projects/active-directory.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Juan Morales">
+<meta property="og:title" content="Active Directory &amp; Access Management Lab | Juan Morales">
+<meta property="og:description" content="Verified department-level file access, offboarded a test user and diagnosed Group Policy scope on a Windows workstation.">
+<meta property="og:url" content="https://jum22v.github.io/Portfolio/projects/active-directory.html">
+<meta property="og:image" content="https://jum22v.github.io/Portfolio/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Juan Morales, Cybersecurity Analyst candidate. Network detection, Windows identity and access.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Active Directory &amp; Access Management Lab | Juan Morales">
+<meta name="twitter:description" content="Verified department-level file access, offboarded a test user and diagnosed Group Policy scope on a Windows workstation.">
+<meta name="twitter:image" content="https://jum22v.github.io/Portfolio/og-image.png">
+<link rel="icon" href="../favicon.png?v=jm2" type="image/png" sizes="64x64">
+<link rel="preload" href="../fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="detail-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="identity" href="../index.html"><span class="mark" aria-hidden="true">JM</span><span>Juan Morales</span></a>
+    <nav aria-label="Main"><a href="../index.html#work">Work</a><a href="../index.html#experience">Experience</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a><a class="nav-resume" href="../Juan_Morales_Resume.pdf">Resume</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="case-hero"><div class="wrap">
+  <a class="back" href="../index.html#work">All projects</a>
+  <p class="eyebrow">Windows identity <span aria-hidden="true">/</span> <time datetime="2026-11">Nov 2026</time></p>
+  <h1>Active Directory &amp; Access Management Lab</h1>
+  <p class="intro">Who can write to a shared folder, and what changes when an employee leaves?</p>
+  <ul class="stack" aria-label="Tools"><li>Windows Server 2025</li><li>PowerShell</li><li>Hyper-V</li><li>Group Policy</li></ul>
+  
+</div></section>
+<div class="wrap case-grid">
+  <article aria-label="Case study">
+    <section><h2>The setup</h2><p>I connected a Windows Server 2025 domain controller and a Windows 11 client on a private Hyper-V switch. The domain controller hosted DNS, and I used Finance and IT security groups to set SMB and NTFS permissions.</p></section><section><h2>Account lifecycle</h2><p>I provisioned a test employee with PowerShell, assigned Finance group membership, then disabled the account and removed its access during offboarding. A fresh Windows sign-in was blocked after the account was disabled.</p></section><section><h2>Policy troubleshooting</h2><p>I deployed a 60-second workstation auto-lock policy. I disabled and restored its link on the Workstations OU and used gpresult to verify when the policy appeared in the client’s applied list.</p></section>
+  </article>
+  <aside class="evidence" aria-labelledby="evidence-heading">
+    <h2 id="evidence-heading">Lab results</h2>
+    <strong>4 of 4 access checks</strong>
+    <p>allowed and denied paths tested</p>
+    <table><caption class="sr-only">Observed results for Active Directory &amp; Access Management Lab</caption>
+      <thead><tr><th scope="col">Case</th><th scope="col">Finance share</th><th scope="col">IT share</th></tr></thead>
+      <tbody><tr><th scope="row">Finance user</th><td>Finance: write allowed</td><td>IT: access denied</td></tr><tr><th scope="row">IT user</th><td>Finance: access denied</td><td>IT: write allowed</td></tr></tbody>
+    </table>
+  </aside>
+</div>
+<section class="wrap case-screenshots" aria-labelledby="screenshots-heading">
+  <div class="section-heading"><h2 id="screenshots-heading">Lab screenshots</h2><p>Select an image to open it at full size.</p></div>
+  <div class="screenshot-grid">
+    <figure>
+      <a href="../ad-share-permissions.webp" aria-label="Open Department share permissions screenshot at full size"><img src="../ad-share-permissions.webp" width="1026" height="872" alt="File Explorer shows two files in the Finance share while an error dialog denies access to the IT share." loading="lazy" decoding="async"></a>
+      <figcaption><strong>Department share permissions</strong><span>Maya can open the Finance share. Windows denies access to the IT share.</span></figcaption>
+    </figure><figure>
+      <a href="../ad-disabled-account.webp" aria-label="Open Sign-in after offboarding screenshot at full size"><img src="../ad-disabled-account.webp" width="1026" height="872" alt="The CLIENT01 sign-in screen says the account has been disabled." loading="lazy" decoding="async"></a>
+      <figcaption><strong>Sign-in after offboarding</strong><span>After Alex’s account was disabled, CLIENT01 rejected a fresh sign-in.</span></figcaption>
+    </figure><figure>
+      <a href="../ad-applied-group-policy.webp" aria-label="Open Applied Group Policy screenshot at full size"><img src="../ad-applied-group-policy.webp" width="1026" height="872" alt="PowerShell lists Workstation - Auto Lock under Applied Group Policy Objects." loading="lazy" decoding="async"></a>
+      <figcaption><strong>Applied Group Policy</strong><span>The workstation lists the auto-lock policy under Applied Group Policy Objects.</span></figcaption>
+    </figure>
+  </div>
+</section>
+<nav class="wrap case-next" aria-label="Next project"><span>Next project</span><a href="benchmark-replication.html">LLM Offensive Security Benchmark Replication</a></nav>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner"><span>Juan Morales · Miami, Florida</span><span class="footer-links"><a href="https://github.com/jum22v">GitHub</a><a href="https://www.linkedin.com/in/jmorales03/">LinkedIn</a><a href="../Juan_Morales_Resume.pdf">Resume</a></span></div></footer>
+
+</body>
+</html>

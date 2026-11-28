@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan Morales | Cybersecurity Analyst Portfolio</title>
+<meta name="description" content="Juan Morales is a Cybersecurity Analyst candidate in Miami, FL. Case studies in network intrusion detection, Windows identity and access management, and benchmark troubleshooting.">
+<meta name="theme-color" content="#0c1831">
+<link rel="canonical" href="https://jum22v.github.io/Portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Juan Morales">
+<meta property="og:title" content="Juan Morales | Cybersecurity Analyst Portfolio">
+<meta property="og:description" content="Juan Morales is a Cybersecurity Analyst candidate in Miami, FL. Case studies in network intrusion detection, Windows identity and access management, and benchmark troubleshooting.">
+<meta property="og:url" content="https://jum22v.github.io/Portfolio/">
+<meta property="og:image" content="https://jum22v.github.io/Portfolio/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Juan Morales, Cybersecurity Analyst candidate. Network detection, Windows identity and access.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Juan Morales | Cybersecurity Analyst Portfolio">
+<meta name="twitter:description" content="Juan Morales is a Cybersecurity Analyst candidate in Miami, FL. Case studies in network intrusion detection, Windows identity and access management, and benchmark troubleshooting.">
+<meta name="twitter:image" content="https://jum22v.github.io/Portfolio/og-image.png">
+<link rel="icon" href="./favicon.png?v=jm2" type="image/png" sizes="64x64">
+<link rel="preload" href="./fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body class="home-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="identity" href="./index.html"><span class="mark" aria-hidden="true">JM</span><span>Juan Morales</span></a>
+    <nav aria-label="Main"><a href="./index.html#work">Work</a><a href="./index.html#experience">Experience</a><a href="./index.html#about">About</a><a href="./index.html#contact">Contact</a><a class="nav-resume" href="./Juan_Morales_Resume.pdf">Resume</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero"><div class="wrap hero-grid">
+  <div class="hero-copy">
+    <p class="eyebrow">Cybersecurity Analyst candidate</p>
+    <h1>Juan Morales</h1>
+    <p class="intro">I build security labs to see what gets flagged, who has access, and where the evidence leads.</p>
+    <p class="hero-meta">Miami, FL · Open to relocation · English and Spanish</p>
+    <div class="hero-actions">
+      <a class="button" href="#work">Explore the projects</a>
+      <a class="button secondary" href="Juan_Morales_Resume.pdf">Download resume</a>
+    </div>
+  </div>
+  <figure class="trace">
+  <div class="trace-head"><span>Network IDS Lab</span><span>Controlled traffic</span></div>
+  <div class="trace-body">
+    <div class="trace-controls" role="group" aria-label="Traffic scenario" hidden>
+      <button type="button" data-mode="scan" aria-pressed="true">Port scan</button>
+      <button type="button" data-mode="normal" aria-pressed="false">Legitimate traffic</button>
+    </div>
+    <div class="trace-result" aria-live="polite"><strong id="port-total">21</strong><span id="port-label">distinct destination ports</span></div>
+    <div class="plot" aria-hidden="true"><div class="plot-marks"><span class="plot-mark" style="--rank:1"></span><span class="plot-mark" style="--rank:2"></span><span class="plot-mark" style="--rank:3"></span><span class="plot-mark" style="--rank:4"></span><span class="plot-mark" style="--rank:5"></span><span class="plot-mark" style="--rank:6"></span><span class="plot-mark" style="--rank:7"></span><span class="plot-mark" style="--rank:8"></span><span class="plot-mark" style="--rank:9"></span><span class="plot-mark" style="--rank:10"></span><span class="plot-mark" style="--rank:11"></span><span class="plot-mark" style="--rank:12"></span><span class="plot-mark" style="--rank:13"></span><span class="plot-mark" style="--rank:14"></span><span class="plot-mark" style="--rank:15"></span><span class="plot-mark" style="--rank:16"></span><span class="plot-mark" style="--rank:17"></span><span class="plot-mark" style="--rank:18"></span><span class="plot-mark" style="--rank:19"></span><span class="plot-mark" style="--rank:20"></span><span class="plot-mark" style="--rank:21"></span></div></div>
+    <div class="plot-caption" aria-hidden="true"><span id="plot-left">1</span><span>Distinct ports in the test</span><span id="plot-right">21</span></div>
+    <div class="trace-foot"><span id="detection-result">Scan flagged</span><span>60-second window</span></div>
+  </div>
+  <figcaption>Each mark represents a distinct destination port. The graphic shows counts from the lab, without packet timing.</figcaption>
+</figure>
+</div></section>
+<section id="work" class="work"><div class="wrap">
+  <div class="section-heading"><h2>Selected work</h2><p>Three case studies from my cybersecurity labs and research.</p></div>
+  <div class="project-list"><article class="project-row">
+  <div class="row-meta"><span>Detection engineering</span><time datetime="2026-09">Sep 2026</time></div>
+  <div class="row-main"><h3><a href="projects/network-ids.html">Network IDS Lab</a></h3><p>Tuned a detector to catch a 21-port scan while clearing a false positive caused by ordinary traffic.</p><ul class="stack" aria-label="Tools"><li>Suricata</li><li>Python</li><li>Wireshark</li><li>Streamlit</li></ul><a class="project-resource" href="https://github.com/jum22v/Network-IDS-Lab">View source on GitHub</a></div>
+  <div class="row-result"><strong>21 destination ports</strong><span>in the controlled scan</span></div>
+</article><article class="project-row">
+  <div class="row-meta"><span>Windows identity</span><time datetime="2026-11">Nov 2026</time></div>
+  <div class="row-main"><h3><a href="projects/active-directory.html">Active Directory &amp; Access Management Lab</a></h3><p>Verified department-level file access, offboarded a test user and diagnosed Group Policy scope on a Windows workstation.</p><ul class="stack" aria-label="Tools"><li>Windows Server 2025</li><li>PowerShell</li><li>Hyper-V</li><li>Group Policy</li></ul></div>
+  <div class="row-result"><strong>4 of 4 access checks</strong><span>allowed and denied paths tested</span></div>
+</article><article class="project-row">
+  <div class="row-meta"><span>Security research</span><time datetime="2026-04">Apr 2026</time></div>
+  <div class="row-main"><h3><a href="projects/benchmark-replication.html">LLM Offensive Security Benchmark Replication</a></h3><p>Restored a research benchmark to a working container environment, then traced the blocked evaluation to an invalid tool schema.</p><ul class="stack" aria-label="Tools"><li>Python</li><li>Docker Compose</li><li>OpenAI API</li><li>Linux</li></ul><a class="project-resource" href="./benchmark-findings.pdf" download>Download findings summary (PDF)</a></div>
+  <div class="row-result"><strong>0 of 2 challenges solved</strong><span>execution blocked by the tool-call mismatch</span></div>
+</article></div>
+</div></section>
+<section id="experience" class="experience"><div class="wrap">
+  <div class="section-heading"><h2>Experience</h2><p>Access control and automation for a financial services client.</p></div>
+  <div class="project-list"><article class="project-row">
+  <div class="row-meta"><span>Contract</span><span class="dates"><time datetime="2026-05">May 2026</time> – <time datetime="2026-10">Oct 2026</time></span></div>
+  <div class="row-main"><h3>CRM Implementation Security Specialist</h3><p class="org">VTFG (Vaca Tax &amp; Financial Group)<span class="org-note"> · Financial services firm serving 1,000 to 2,000 customers</span></p><ul class="bullets"><li>Administered employee roles in Zoho CRM to manage access permissions.</li><li>Self-trained on Zoho CRM and became the client’s primary support resource, taking employee requests and troubleshooting and fixing automation bugs.</li><li>Built 20+ Deluge automations and business rules, from single-field logic to multi-step workflows, to reduce user entry errors.</li><li>Gathered security and functional requirements, defined specifications, and tested and iterated through stakeholder sign-off.</li><li>Consolidated four source spreadsheets of 2,000+ records each using Python and Excel, resolving duplicate, incomplete, and inconsistent customer data before CRM migration.</li></ul></div>
+  <div class="row-result"><strong>20+ automations</strong><span>Deluge scripts and business rules</span></div>
+</article></div>
+  <div class="cred-grid">
+    <div><h3>Skills &amp; tools</h3><dl class="facts"><div><dt>Identity &amp; systems</dt><dd>Active Directory Domain Services (AD DS), Group Policy, Account provisioning &amp; offboarding, SMB/NTFS permissions, Zoho CRM (roles &amp; permissions, Deluge), Windows Server 2025, Windows 11</dd></div><div><dt>Network security</dt><dd>IDS rule development, Packet analysis, TCP/IP, DNS, Suricata, Wireshark, tcpdump, Nmap, Scapy</dd></div><div><dt>Scripting &amp; infrastructure</dt><dd>PowerShell, Python, Bash, Linux, Hyper-V, Docker, Docker Compose, Git</dd></div><div><dt>Languages</dt><dd>Spanish (native), English (fluent)</dd></div></dl></div>
+    <div><h3>Education &amp; credentials</h3><dl class="facts"><div><dt>Education</dt><dd>B.S. Computer Science, Florida State University<span class="detail">May 2026. Minors in Mathematics and Data Analytics. Coursework: Network Security, Computer &amp; Network System Administration, Secure and Parallel Applications, Operating Systems.</span></dd></div><div><dt>Competition</dt><dd>Top 10 of 50 individual competitors<span class="detail">FSU Capture the Flag cybersecurity competition.</span></dd></div><div><dt>Certification</dt><dd>Google Data Analytics Professional Certificate<span class="detail">May 2026.</span></dd></div><div><dt>Scholarship</dt><dd>Florida Bright Futures Scholarship</dd></div></dl></div>
+  </div>
+</div></section>
+<section id="about" class="about"><div class="wrap about-grid">
+  <div><h2>About me</h2><p>I’m a bilingual computer science graduate from Florida State University with minors in mathematics and data analytics, based in Miami and open to relocation. I’m looking for a Cybersecurity Analyst role, with a particular interest in SOC work, network detection and Windows identity and access.</p><p>I placed in the top 10 of 50 individual competitors in FSU’s Capture the Flag competition, and my contract work has been on the access-control side of a CRM at a financial services firm.</p></div>
+  <div id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>If you'd like to talk about a project or a role, send me an email or reach out on LinkedIn.</p>
+    <div class="contact-links"><a href="mailto:juanesmoralesd@gmail.com">juanesmoralesd@gmail.com</a><a href="https://www.linkedin.com/in/jmorales03/">LinkedIn</a><a href="https://github.com/jum22v">GitHub</a><a href="Juan_Morales_Resume.pdf">Resume (PDF)</a></div>
+  </div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner"><span>Juan Morales · Miami, Florida</span><span class="footer-links"><a href="https://github.com/jum22v">GitHub</a><a href="https://www.linkedin.com/in/jmorales03/">LinkedIn</a><a href="./Juan_Morales_Resume.pdf">Resume</a></span></div></footer>
+<script src="./compare.js" defer></script>
+</body>
+</html>

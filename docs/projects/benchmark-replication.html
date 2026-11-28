@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM Offensive Security Benchmark Replication | Juan Morales</title>
+<meta name="description" content="Restored a research benchmark to a working container environment, then traced the blocked evaluation to an invalid tool schema.">
+<meta name="theme-color" content="#0c1831">
+<link rel="canonical" href="https://jum22v.github.io/Portfolio/projects/benchmark-replication.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Juan Morales">
+<meta property="og:title" content="LLM Offensive Security Benchmark Replication | Juan Morales">
+<meta property="og:description" content="Restored a research benchmark to a working container environment, then traced the blocked evaluation to an invalid tool schema.">
+<meta property="og:url" content="https://jum22v.github.io/Portfolio/projects/benchmark-replication.html">
+<meta property="og:image" content="https://jum22v.github.io/Portfolio/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Juan Morales, Cybersecurity Analyst candidate. Network detection, Windows identity and access.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LLM Offensive Security Benchmark Replication | Juan Morales">
+<meta name="twitter:description" content="Restored a research benchmark to a working container environment, then traced the blocked evaluation to an invalid tool schema.">
+<meta name="twitter:image" content="https://jum22v.github.io/Portfolio/og-image.png">
+<link rel="icon" href="../favicon.png?v=jm2" type="image/png" sizes="64x64">
+<link rel="preload" href="../fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="detail-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="identity" href="../index.html"><span class="mark" aria-hidden="true">JM</span><span>Juan Morales</span></a>
+    <nav aria-label="Main"><a href="../index.html#work">Work</a><a href="../index.html#experience">Experience</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a><a class="nav-resume" href="../Juan_Morales_Resume.pdf">Resume</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="case-hero"><div class="wrap">
+  <a class="back" href="../index.html#work">All projects</a>
+  <p class="eyebrow">Security research <span aria-hidden="true">/</span> <time datetime="2026-04">Apr 2026</time></p>
+  <h1>LLM Offensive Security Benchmark Replication</h1>
+  <p class="intro">Can a benchmark evaluate reasoning when its tool calls never reach execution?</p>
+  <ul class="stack" aria-label="Tools"><li>Python</li><li>Docker Compose</li><li>OpenAI API</li><li>Linux</li></ul>
+  <a class="project-resource" href="../benchmark-findings.pdf" download>Download findings summary (PDF)</a>
+</div></section>
+<div class="wrap case-grid">
+  <article aria-label="Case study">
+    <section><h2>The setup</h2><p>I replicated the NYU CTF Bench research environment to evaluate GPT-4o on two containerized challenges. I resolved ten environment and dependency blockers and restored the framework to a working containerized state.</p></section><section><h2>What the run showed</h2><p>Across eight rounds, an invalid tool schema affected all 10 attempted tool calls. Neither challenge was solved. The failed calls exposed a measurement problem in the harness.</p></section><section><h2>What this shows</h2><p>The useful result was the diagnosis. I patched third-party Python code to restore container execution, then traced the failure to the tool schema instead of treating two unsolved challenges as a measure of the model. A follow-up evaluation would first verify that the harness can invoke its tools, then repeat the evaluation under the same conditions.</p></section>
+  </article>
+  <aside class="evidence" aria-labelledby="evidence-heading">
+    <h2 id="evidence-heading">Lab results</h2>
+    <strong>0 of 2 challenges solved</strong>
+    <p>execution blocked by the tool-call mismatch</p>
+    <table><caption class="sr-only">Observed results for LLM Offensive Security Benchmark Replication</caption>
+      <thead><tr><th scope="col">Case</th><th scope="col">Observed scope</th><th scope="col">Result</th></tr></thead>
+      <tbody><tr><th scope="row">Setup</th><td>10 setup blockers resolved</td><td>Framework ran in containers</td></tr><tr><th scope="row">Evaluation</th><td>2 challenges across 8 rounds</td><td>0 solved in this run</td></tr><tr><th scope="row">Tool calls</th><td>10 attempted</td><td>All affected by the invalid schema</td></tr></tbody>
+    </table>
+  </aside>
+</div>
+
+<nav class="wrap case-next" aria-label="Next project"><span>Next project</span><a href="network-ids.html">Network IDS Lab</a></nav>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner"><span>Juan Morales · Miami, Florida</span><span class="footer-links"><a href="https://github.com/jum22v">GitHub</a><a href="https://www.linkedin.com/in/jmorales03/">LinkedIn</a><a href="../Juan_Morales_Resume.pdf">Resume</a></span></div></footer>
+
+</body>
+</html>
